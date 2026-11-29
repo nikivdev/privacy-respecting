@@ -241,6 +241,7 @@ The list is separated into topics and each service or software stated gives supp
 
 - [Mycroft](https://mycroft.ai/) - Open-source AI assistant, range of hardware options.
 - Apple Siri and HomePod - [Apple Privacy](https://www.apple.com/lae/privacy/).
+- [Destiny](https://nandai.org/download) - Runs open-weight AI models offline on Apple Silicon Macs with zero telemetry or mandatory account login.
 
 ## Maps & Navigation
 
