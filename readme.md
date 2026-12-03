@@ -241,6 +241,7 @@ The list is separated into topics and each service or software stated gives supp
 
 - [Mycroft](https://mycroft.ai/) - Open-source AI assistant, range of hardware options.
 - Apple Siri and HomePod - [Apple Privacy](https://www.apple.com/lae/privacy/).
+- [Okroh](https://okroh.com) - Private AI chat app for Mac and Windows. Chats and memory stay encrypted on your computer, and personal details such as emails and phone numbers are replaced with stand-ins before a message is sent to the AI model.
 
 ## Maps & Navigation
 
