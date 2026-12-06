@@ -211,6 +211,7 @@ The list is separated into topics and each service or software stated gives supp
 - [Bromite](https://github.com/bromite/bromite) - Bromite is a Chromium fork with support for ad blocking and enhanced privacy. Available only for android devices.
 - [Marshall](https://github.com/bad-antics/marshall) - Hardened privacy browser built on WebKit2GTK with built-in ad/tracker blocking, fingerprint resistance, HTTPS enforcement, and no telemetry. Linux native.
 - [Nav0](https://nav0.org) - Minimal, open-source desktop browser built on Chromium with zero telemetry, tracking, or data collection.
+- [Donut Browser](https://donutbrowser.com/) - Anti-detect browser that gives each profile its own fingerprint, cookies and proxy or VPN, with no account and no telemetry. The app is open source; the Wayfern engine is proprietary.
 
 **❔ Questionable:**
 
