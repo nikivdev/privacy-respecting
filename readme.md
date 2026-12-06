@@ -132,6 +132,7 @@ The list is separated into topics and each service or software stated gives supp
 ## Hosting
 
 - [Decentralized Web](https://decentralized-web.vercel.app/) - Static web page hosting in URLs.
+- [PhantomVPS](https://phantomvps.com/) - VPS and dedicated servers paid in Monero or other crypto; sign up with an access key, a user ID or an email, no ID documents or phone number.
 
 ## VPN
 
