@@ -17,6 +17,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 - [Video Sharing](#video-sharing)
 - [AI Assistants](#ai-assistants)
 - [Maps & Navigation](#maps--navigation)
+- [Health & Clinical Tools](#health--clinical-tools)
 - [Related](#related)
 
 ## What?
@@ -253,6 +254,16 @@ The list is separated into topics and each service or software stated gives supp
 
 - [OpenStreetMap](https://www.openstreetmap.org/) - Community-built open mapping data with no tracking.
 - [MapAtlas](https://mapatlas.eu) - European privacy-first mapping API for geocoding, routing, and map tiles. EU-hosted, GDPR compliant, ISO 27001 certified, no user tracking or IP logging.
+
+## Health & Clinical Tools
+
+**⚠️ You are the product:**
+
+- Ad-supported medical symptom portals - Track intimate symptom searches, health interests, and demographic profiles for behavioral advertising.
+
+**🔏 Alternatives:**
+
+- [Health Vietnam](https://healthvietnam.com/en/tools) - Browser-private clinical and nutrition calculators (WHO Asia-Pacific BMI/TDEE, CKD-EPI 2021 eGFR, ADAG HbA1c, pediatric z-scores) running client-side without login or server upload, backed by a [CC-BY-4.0 methodology repository](https://github.com/healthvietnam/healthvietnam.com).
 
 ## Related
 
