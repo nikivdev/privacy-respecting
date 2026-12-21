@@ -261,6 +261,7 @@ The list is separated into topics and each service or software stated gives supp
 - [Digital Privacy Tips](https://bluz71.github.io/2018/06/20/digital-privacy-tips.html)
 - [Personal Security Checklist](https://github.com/Lissy93/personal-security-checklist) - Another list of tips for protecting privacy & security
 - [PRISM Break](https://prism-break.org/en/all/) - Opt out of global data surveillance programs like PRISM, XKeyscore and Tempora. [(GitLab)](https://gitlab.com/prism-break/prism-break)
+- [F*ck Data Brokers](https://databrokers.dev/) - Free MIT-licensed local tool that prepares data-broker removal requests through your own mailbox; it does not search broker sites or prove deletion. [(GitHub)](https://github.com/gary23w/f-ck_data_brokers)
 - [List of best privacy practices](https://spideroak.com/infosec/)
 - [Privacy awesome list](https://github.com/KevinColemanInc/awesome-privacy)
 - [Awesome self hosted](https://github.com/Kickball/awesome-selfhosted)
