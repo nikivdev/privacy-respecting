@@ -280,6 +280,7 @@ The list is separated into topics and each service or software stated gives supp
 - [EFF SDD](https://ssd.eff.org/) - EFF's surveillance self-defense guide.
 - [Restore privacy](https://restoreprivacy.com/google-alternatives/) - Privacy-preserving alternatives to popular Google products.
 - [EPIC privacy tools](https://www.epic.org/privacy/tools.html) - EPIC's collection of privacy-preserving tools.
+- [Altworthy](https://altworthy.com/) - Find alternatives to Big Tech apps and check who owns each service, where it is based and whether you can host it yourself.
 - [Secured.fyi](https://secured.fyi/) - A ranking of paid and free services based on security and privacy attributes.
 - [That one privacy site](https://thatoneprivacysite.net/) - A detailed privacy-oriented comparison between VPN and E-mail providers.
 - [Disroot](https://disroot.org/) - A platform providing online services based on principles of freedom, privacy, federation and decentralization.
